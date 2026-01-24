@@ -75,6 +75,7 @@ resource "aws_iam_user_policy" "require_mfa_policy" {
           "iam:GetAccountPasswordPolicy",
           "iam:CreateVirtualMFADevice",
           "iam:EnableMFADevice",
+          "iam:ListGroups",
           "iam:ListMFADevices",
           "iam:ListVirtualMFADevices",
           "iam:ResyncMFADevice",
