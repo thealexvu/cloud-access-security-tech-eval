@@ -157,6 +157,8 @@ resource "aws_iam_policy" "cyberark_poc_user_policy" {
           "lambda:InvokeFunction",
           "lambda:UpdateFunctionCode",
           "lambda:UpdateFunctionConfiguration",
+          "lambda:TagResource",
+          "lambda:UntagResource",
           "s3:BypassGovernanceRetention",
           "s3:CreateBucket",
           "s3:DeleteBucket",
