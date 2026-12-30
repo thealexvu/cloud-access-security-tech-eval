@@ -3,7 +3,7 @@ sudo yum install -y file
 set -e
 
 echo "➡ Fetching latest Terraform version..."
-LATEST=$(curl -s https://checkpoint-api.hashicorp.com/v1/check/terraform | grep -oP '"current_version":"\K[0-9]+\.[0-9]+\.[0-9]+')
+LATEST==$(curl -s https://api.github.com/repos/hashicorp/terraform/releases/latest | grep '"tag_name":' | sed -E 's/.*"v([^"]+)".*/\1/')
 
 DOWNLOAD_URL="https://releases.hashicorp.com/terraform/${LATEST}/terraform_${LATEST}_linux_amd64.zip"
 
